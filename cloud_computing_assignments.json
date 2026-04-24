@@ -1,0 +1,1499 @@
+{
+  "assignments": [
+    {
+      "week": 1,
+      "questions": [
+        {
+          "id": 1,
+          "type": "MCQ",
+          "question": "Which one of the following statements least aligns with the NIST defined essential characteristics of cloud computing?",
+          "options": [
+            {"key": "A", "text": "On-demand self-service"},
+            {"key": "B", "text": "Rapid elasticity"},
+            {"key": "C", "text": "Guaranteed zero downtime for all services"},
+            {"key": "D", "text": "Measured service"}
+          ],
+          "correctAnswer": ["C"],
+          "explanation": "NIST does not include guaranteed zero downtime as a characteristic."
+        },
+        {
+          "id": 2,
+          "type": "MCQ",
+          "question": "A user accesses Google Docs through a web browser and collaborates in real-time with others. The user never manages servers, operating systems, or runtime environments. However, Google Docs internally relies on Google Cloud’s infrastructure and platforms. From the user’s perspective, Google Docs is best classified as:",
+          "options": [
+            {"key": "A", "text": "PaaS"},
+            {"key": "B", "text": "IaaS"},
+            {"key": "C", "text": "SaaS"},
+            {"key": "D", "text": "FaaS"}
+          ],
+          "correctAnswer": ["C"],
+          "explanation": "It is a complete application delivered over internet → SaaS."
+        },
+        {
+          "id": 3,
+          "type": "MCQ",
+          "question": "Which of the following is a public cloud platform in typical commercial cloud computing?",
+          "options": [
+            {"key": "A", "text": "Windows Server with Hyper-V installed on an organization’s on-premise hardware"},
+            {"key": "B", "text": "Google Cloud Platform services accessible over the public Internet"},
+            {"key": "C", "text": "A private OpenStack cloud running inside a company’s own data center"},
+            {"key": "D", "text": "VMware vSphere used for internal virtualization"}
+          ],
+          "correctAnswer": ["B"],
+          "explanation": "Public cloud is accessible over the public internet."
+        },
+        {
+          "id": 4,
+          "type": "MCQ",
+          "question": "Virtualization technology allows multiple virtual machines (VMs) to run on a single physical system or on a cluster of physical systems. Which of the following statements is the MOST accurate?",
+          "options": [
+            {"key": "A", "text": "Each VM always shares the same operating system kernel with the host OS."},
+            {"key": "B", "text": "Multiple VMs can run different operating systems on the same physical machine simultaneously."},
+            {"key": "C", "text": "Virtualization is only possible in cloud computing environments."},
+            {"key": "D", "text": "Virtualization prevents resource overcommitment on the host system."}
+          ],
+          "correctAnswer": ["B"],
+          "explanation": "VMs allow multiple OSs on same hardware."
+        },
+        {
+          "id": 5,
+          "type": "MCQ",
+          "question": "A distributed system is typically preferred when the task is: (i) Data-intensive (large volumes of data distributed across locations) (ii) Compute-intensive (requires heavy parallel processing) (iii) Latency-sensitive but confined to a single machine Choose the BEST option:",
+          "options": [
+            {"key": "A", "text": "Only (i)"},
+            {"key": "B", "text": "Only (ii)"},
+            {"key": "C", "text": "(i) and (ii)"},
+            {"key": "D", "text": "(i), (ii), and (iii)"}
+          ],
+          "correctAnswer": ["C"],
+          "explanation": "Distributed systems suit data + compute intensive tasks."
+        },
+        {
+          "id": 6,
+          "type": "MCQ",
+          "question": "The combination of Service-Oriented Architecture (SOA) and Cloud Computing led to a paradigm where almost any IT capability can be delivered as a network-accessible service. This is often referred to as:",
+          "options": [
+            {"key": "A", "text": "FTP"},
+            {"key": "B", "text": "SNTP"},
+            {"key": "C", "text": "XaaS"},
+            {"key": "D", "text": "FaaS"}
+          ],
+          "correctAnswer": ["C"],
+          "explanation": "Everything as a Service paradigm."
+        },
+        {
+          "id": 7,
+          "type": "MSQ",
+          "question": "PaaS (Platform as a Service) brings several benefits to application developers. Which of the following statements about PaaS are CORRECT? (i) It abstracts away infrastructure management, allowing focus on application logic. (ii) It can provide integrated services such as databases, web services, and messaging. (iii) It always gives full root-level access to underlying virtual machines. (iv) It supports rapid creation and deployment of software applications.",
+          "options": [
+            {"key": "A", "text": "(i), (ii), and (iv) only"},
+            {"key": "B", "text": "(ii) and (iii) only"},
+            {"key": "C", "text": "(i) and (iii) only"},
+            {"key": "D", "text": "(i), (ii), (iii), and (iv)"}
+          ],
+          "correctAnswer": ["A"],
+          "explanation": "PaaS abstracts infra and supports rapid deployment but does not provide root access."
+        },
+        {
+          "id": 8,
+          "type": "MCQ",
+          "question": "In the context of virtualization, which statement best distinguishes a Type-1 (bare-metal) hypervisor from a Type-2 hypervisor?",
+          "options": [
+            {"key": "A", "text": "Type-1 runs on top of an OS; Type-2 runs directly on hardware."},
+            {"key": "B", "text": "Type-1 typically gives lower virtualization overhead because it runs directly on hardware."},
+            {"key": "C", "text": "Type-2 can run multiple OSs; Type-1 cannot."},
+            {"key": "D", "text": "Type-1 is only used for desktop virtualization."}
+          ],
+          "correctAnswer": ["B"],
+          "explanation": "Type-1 runs directly on hardware reducing overhead."
+        },
+        {
+          "id": 9,
+          "type": "MCQ",
+          "question": "Which of the following is a valid example of Platform as a Service (PaaS)?",
+          "options": [
+            {"key": "A", "text": "A server image you configure and manage yourself on a rented VM"},
+            {"key": "B", "text": "A managed relational database instance with automatic backups and scaling"},
+            {"key": "C", "text": "A virtual machine where you install your own operating system"},
+            {"key": "D", "text": "A bare-metal server managed entirely by your organization"}
+          ],
+          "correctAnswer": ["B"],
+          "explanation": "Managed DB is PaaS."
+        },
+        {
+          "id": 10,
+          "type": "MCQ",
+          "question": "A __________ is a distributed computer system that consists of a collection of interconnected stand-alone computers working together as an integrated computing resource, typically located in close proximity and managed as a single system.",
+          "options": [
+            {"key": "A", "text": "Grid"},
+            {"key": "B", "text": "Cluster"},
+            {"key": "C", "text": "Cloud"},
+            {"key": "D", "text": "Node"}
+          ],
+          "correctAnswer": ["B"],
+          "explanation": "Cluster = tightly coupled systems working together."
+        }
+      ]
+    },
+    {
+      "week": 2,
+      "questions": [
+        {
+          "id": 11,
+          "type": "MCQ",
+          "question": "Para-virtualization is best described as:",
+          "options": [
+            {"key": "A", "text": "Running an unmodified guest OS on top of a hypervisor with full CPU trapping."},
+            {"key": "B", "text": "Modifying the guest OS to use hypervisor-aware interfaces for certain privileged operations."},
+            {"key": "C", "text": "Emulating hardware in software so guests don’t need any changes."},
+            {"key": "D", "text": "Running containers that share the host kernel."}
+          ],
+          "correctAnswer": ["B"],
+          "explanation": "Para-virtualization modifies the guest OS to interact efficiently with the hypervisor."
+        },
+        {
+          "id": 12,
+          "type": "MCQ",
+          "question": "Which statement about a community cloud is MOST accurate?",
+          "options": [
+            {"key": "A", "text": "Owned and operated by a single organization for its exclusive use."},
+            {"key": "B", "text": "Shared infrastructure among several organizations with similar compliance/regulatory needs."},
+            {"key": "C", "text": "A public cloud account with extra IAM roles."},
+            {"key": "D", "text": "Always the most cost-effective option for small startups."}
+          ],
+          "correctAnswer": ["B"],
+          "explanation": "Community cloud is shared among organizations with similar needs."
+        },
+        {
+          "id": 13,
+          "type": "MSQ",
+          "question": "When an organization considers using an outsourced private cloud, which of the following should be explicitly considered? (i) Network dependency and SLAs (ii) Risks from multi-tenancy / co-residency (iii) Legal/regulatory/compliance implications of where data is hosted",
+          "options": [
+            {"key": "A", "text": "Only (i)"},
+            {"key": "B", "text": "(i) and (ii) only"},
+            {"key": "C", "text": "(i) and (iii) only"},
+            {"key": "D", "text": "(i), (ii) and (iii)"}
+          ],
+          "correctAnswer": ["D"],
+          "explanation": "All factors are critical in outsourced private cloud."
+        },
+        {
+          "id": 14,
+          "type": "MCQ",
+          "question": "When processing very large XML files in a memory-constrained environment, which XML parser API is MOST appropriate?",
+          "options": [
+            {"key": "A", "text": "DOM"},
+            {"key": "B", "text": "SAX"},
+            {"key": "C", "text": "StAX"},
+            {"key": "D", "text": "All are equally suitable"}
+          ],
+          "correctAnswer": ["C"],
+          "explanation": "StAX provides pull-based parsing with low memory usage and control."
+        },
+        {
+          "id": 15,
+          "type": "MCQ",
+          "question": "A hypervisor shows 40% CPU usage while VMs report only 15%. What explains the gap?",
+          "options": [
+            {"key": "A", "text": "Binary translation"},
+            {"key": "B", "text": "Hypervisor overhead"},
+            {"key": "C", "text": "Unmodified OS issue"},
+            {"key": "D", "text": "Efficient overcommitment"}
+          ],
+          "correctAnswer": ["B"],
+          "explanation": "Overhead from context switching, memory and I/O handling."
+        },
+        {
+          "id": 16,
+          "type": "MCQ",
+          "question": "Which statement clarifies Hypervisor, Virtual Machine Monitor, and Cluster Manager?",
+          "options": [
+            {"key": "A", "text": "All synonymous"},
+            {"key": "B", "text": "Hypervisor = VMM; VMM adds orchestration; Cluster Manager manages physical machines"},
+            {"key": "C", "text": "Hypervisor Type1 only"},
+            {"key": "D", "text": "Different layers"}
+          ],
+          "correctAnswer": ["B"],
+          "explanation": "Hypervisor and VMM are core, cluster manager manages nodes."
+        },
+        {
+          "id": 17,
+          "type": "MCQ",
+          "question": "Speed and flexibility are disadvantages of para-virtualization.",
+          "options": [
+            {"key": "A", "text": "True"},
+            {"key": "B", "text": "False"}
+          ],
+          "correctAnswer": ["A"],
+          "explanation": "Requires OS modification reducing flexibility."
+        },
+        {
+          "id": 18,
+          "type": "MCQ",
+          "question": "Which mechanism was designed as registry/discovery for web services?",
+          "options": [
+            {"key": "A", "text": "SMS"},
+            {"key": "B", "text": "HTTP"},
+            {"key": "C", "text": "SMTP"},
+            {"key": "D", "text": "UDDI"}
+          ],
+          "correctAnswer": ["D"],
+          "explanation": "UDDI is used for service discovery."
+        },
+        {
+          "id": 19,
+          "type": "MCQ",
+          "question": "Which problems are addressed by traditional web services?",
+          "options": [
+            {"key": "A", "text": "(i) and (ii)"},
+            {"key": "B", "text": "(i), (ii), (iv)"},
+            {"key": "C", "text": "Only (ii)"},
+            {"key": "D", "text": "All"}
+          ],
+          "correctAnswer": ["B"],
+          "explanation": "They do not support ultra-low latency real-time communication."
+        },
+        {
+          "id": 20,
+          "type": "MCQ",
+          "question": "Service-Oriented Architecture models relationships among:",
+          "options": [
+            {"key": "A", "text": "Provider and requestor"},
+            {"key": "B", "text": "Provider and broker"},
+            {"key": "C", "text": "Provider, requestor, broker"},
+            {"key": "D", "text": "Provider, requestor, hypervisor"}
+          ],
+          "correctAnswer": ["C"],
+          "explanation": "SOA includes provider, requestor, and broker."
+        }
+      ]
+    },
+    {
+      "week": 3,
+      "questions": [
+        {
+          "id": 21,
+          "type": "MCQ",
+          "question": "Which of the following is least likely to be specified in an operational cloud Service Level Agreement(SLA)?",
+          "options": [
+            {"key": "A", "text": "Recovery Time Objective (RTO)"},
+            {"key": "B", "text": "Exact encryption algorithm and key storage procedures"},
+            {"key": "C", "text": "Mean Time To Repair (MTTR) for incidents"},
+            {"key": "D", "text": "Penalty / credit calculation for downtime"}
+          ],
+          "correctAnswer": ["B"],
+          "explanation": "SLAs define service commitments, not low-level security implementation details."
+        },
+        {
+          "id": 22,
+          "type": "MCQ",
+          "question": "Which level is typically included in a multilevel cloud Service Level Agreement (SLA)?",
+          "options": [
+            {"key": "A", "text": "Corporate/provider-wide obligations"},
+            {"key": "B", "text": "Individual developer employment contracts"},
+            {"key": "C", "text": "Unrelated third-party agreements"},
+            {"key": "D", "text": "Hardware vendor warranties"}
+          ],
+          "correctAnswer": ["A"],
+          "explanation": "Corporate-level obligations are part of multilevel SLAs."
+        },
+        {
+          "id": 23,
+          "type": "MCQ",
+          "question": "An enterprise signs a three-tier multilevel SLA... which level is legally bound to honor?",
+          "options": [
+            {"key": "A", "text": "Corporate-level SLA"},
+            {"key": "B", "text": "Customer-level SLA"},
+            {"key": "C", "text": "Service-level SLA"},
+            {"key": "D", "text": "Lowest SLA"}
+          ],
+          "correctAnswer": ["C"],
+          "explanation": "Service-level SLA is most specific and binding."
+        },
+        {
+          "id": 24,
+          "type": "MCQ",
+          "question": "Which combination of metrics is most commonly included in production cloud SLAs?",
+          "options": [
+            {"key": "A", "text": "Uptime percentage and MTTR"},
+            {"key": "B", "text": "Developer salary"},
+            {"key": "C", "text": "IP range"},
+            {"key": "D", "text": "Commit frequency"}
+          ],
+          "correctAnswer": ["A"],
+          "explanation": "Uptime and MTTR measure availability and responsiveness."
+        },
+        {
+          "id": 25,
+          "type": "MCQ",
+          "question": "A cloud service handles 10,000 requests/hour with 99.5% success. Failed requests?",
+          "options": [
+            {"key": "A", "text": "5"},
+            {"key": "B", "text": "10"},
+            {"key": "C", "text": "50"},
+            {"key": "D", "text": "500"}
+          ],
+          "correctAnswer": ["C"],
+          "explanation": "0.5% of 10000 = 50 failures."
+        },
+        {
+          "id": 26,
+          "type": "MCQ",
+          "question": "Which feature distinguishes parallel analytic databases from traditional RDBMS?",
+          "options": [
+            {"key": "A", "text": "SQL support"},
+            {"key": "B", "text": "Multi-node parallel execution"},
+            {"key": "C", "text": "ACID rollback"},
+            {"key": "D", "text": "Normalization"}
+          ],
+          "correctAnswer": ["B"],
+          "explanation": "Parallel DBs use distributed execution across nodes."
+        },
+        {
+          "id": 27,
+          "type": "MCQ",
+          "question": "Which architectural choice is LEAST suitable for real-time analytics pipeline?",
+          "options": [
+            {"key": "A", "text": "Kafka + Flink"},
+            {"key": "B", "text": "Google Dataflow"},
+            {"key": "C", "text": "AWS S3 + batch Spark"},
+            {"key": "D", "text": "Azure Event Hubs"}
+          ],
+          "correctAnswer": ["C"],
+          "explanation": "Batch processing cannot meet sub-second latency."
+        },
+        {
+          "id": 28,
+          "type": "MCQ",
+          "question": "Best storage for large parallel video processing?",
+          "options": [
+            {"key": "A", "text": "RDBMS"},
+            {"key": "B", "text": "Object storage with Spark"},
+            {"key": "C", "text": "Single volume"},
+            {"key": "D", "text": "Cache only"}
+          ],
+          "correctAnswer": ["B"],
+          "explanation": "Object storage supports large-scale parallel processing."
+        },
+        {
+          "id": 29,
+          "type": "MCQ",
+          "question": "MapReduce job disk exhaustion cause?",
+          "options": [
+            {"key": "A", "text": "Bad mapper"},
+            {"key": "B", "text": "Combiner missing"},
+            {"key": "C", "text": "Shuffle issue"},
+            {"key": "D", "text": "Network issue"}
+          ],
+          "correctAnswer": ["B"],
+          "explanation": "Combiner reduces intermediate data size."
+        },
+        {
+          "id": 30,
+          "type": "MCQ",
+          "question": "OpenStack vCPU allocation with overcommit?",
+          "options": [
+            {"key": "A", "text": "4100"},
+            {"key": "B", "text": "4150"},
+            {"key": "C", "text": "4050"},
+            {"key": "D", "text": "4200"}
+          ],
+          "correctAnswer": ["C"],
+          "explanation": "900 × 4.5 = 4050."
+        }
+      ]
+    },
+    {
+      "week": 4,
+      "questions": [
+        {
+          "id": 31,
+          "type": "MCQ",
+          "question": "In Azure SQL Database, which of the following statements about compute tiers is/are CORRECT?",
+          "options": [
+            {"key": "A", "text": "Business Critical tier uses remote premium storage for cost optimization"},
+            {"key": "B", "text": "General Purpose tier can replicate synchronously across regions without additional geo-replication configuration"},
+            {"key": "C", "text": "Hyperscale tier allows automatic scaling of storage beyond 100TB without manual intervention"},
+            {"key": "D", "text": "All the above"}
+          ],
+          "correctAnswer": ["C"],
+          "explanation": "Only Hyperscale supports automatic scaling beyond 100TB."
+        },
+        {
+          "id": 32,
+          "type": "MCQ",
+          "question": "An Azure VM supports attaching additional data disks. What ultimately limits the maximum number of attachable disks?",
+          "options": [
+            {"key": "A", "text": "Azure subscription type"},
+            {"key": "B", "text": "Operating system"},
+            {"key": "C", "text": "VM size and SKU"},
+            {"key": "D", "text": "Region availability"}
+          ],
+          "correctAnswer": ["C"],
+          "explanation": "Disk limits are defined by VM size (SKU)."
+        },
+        {
+          "id": 33,
+          "type": "MCQ",
+          "question": "A Linux VM requires passwordless authentication. What is the MOST SECURE approach beyond SSH keys?",
+          "options": [
+            {"key": "A", "text": "SSH public key authentication"},
+            {"key": "B", "text": "Azure AD SSH login via Bastion"},
+            {"key": "C", "text": "Service Principal"},
+            {"key": "D", "text": "Certificate-based SSH"}
+          ],
+          "correctAnswer": ["B"],
+          "explanation": "Azure AD + Bastion eliminates direct SSH exposure."
+        },
+        {
+          "id": 34,
+          "type": "MCQ",
+          "question": "Premium App Service plan provides what additional capability beyond more slots?",
+          "options": [
+            {"key": "A", "text": "Faster swap"},
+            {"key": "B", "text": "Traffic warm-up before swap"},
+            {"key": "C", "text": "No resource usage"},
+            {"key": "D", "text": "Independent scaling"}
+          ],
+          "correctAnswer": ["B"],
+          "explanation": "Premium supports warm-up before swap."
+        },
+        {
+          "id": 35,
+          "type": "MCQ",
+          "question": "Secure access to secrets in Azure App Service?",
+          "options": [
+            {"key": "A", "text": "App Settings"},
+            {"key": "B", "text": "Service Principal"},
+            {"key": "C", "text": "Managed Identity + Key Vault"},
+            {"key": "D", "text": "Storage keys"}
+          ],
+          "correctAnswer": ["C"],
+          "explanation": "Managed Identity avoids storing credentials."
+        },
+        {
+          "id": 36,
+          "type": "MCQ",
+          "question": "Best GCP database for strong consistency and global transactions?",
+          "options": [
+            {"key": "A", "text": "Firestore"},
+            {"key": "B", "text": "Cloud Spanner"},
+            {"key": "C", "text": "Bigtable"},
+            {"key": "D", "text": "BigQuery"}
+          ],
+          "correctAnswer": ["B"],
+          "explanation": "Cloud Spanner provides global strong consistency."
+        },
+        {
+          "id": 37,
+          "type": "MCQ",
+          "question": "OpenStack service for VM placement?",
+          "options": [
+            {"key": "A", "text": "Neutron"},
+            {"key": "B", "text": "Nova Scheduler"},
+            {"key": "C", "text": "Nova Compute"},
+            {"key": "D", "text": "Keystone"}
+          ],
+          "correctAnswer": ["B"],
+          "explanation": "Scheduler decides host placement."
+        },
+        {
+          "id": 38,
+          "type": "MCQ",
+          "question": "Best GCP compute for serverless containers?",
+          "options": [
+            {"key": "A", "text": "Compute Engine"},
+            {"key": "B", "text": "GKE"},
+            {"key": "C", "text": "App Engine"},
+            {"key": "D", "text": "Cloud Run"}
+          ],
+          "correctAnswer": ["D"],
+          "explanation": "Cloud Run is fully serverless container platform."
+        },
+        {
+          "id": 39,
+          "type": "MCQ",
+          "question": "Best storage for massive IoT time-series data?",
+          "options": [
+            {"key": "A", "text": "BigQuery"},
+            {"key": "B", "text": "Cloud SQL"},
+            {"key": "C", "text": "Bigtable"},
+            {"key": "D", "text": "Firestore"}
+          ],
+          "correctAnswer": ["C"],
+          "explanation": "Bigtable is optimized for time-series workloads."
+        },
+        {
+          "id": 40,
+          "type": "MCQ",
+          "question": "Instances cannot obtain IP addresses automatically. Cause?",
+          "options": [
+            {"key": "A", "text": "L3 agent failure"},
+            {"key": "B", "text": "DHCP agent failure"},
+            {"key": "C", "text": "Nova failure"},
+            {"key": "D", "text": "Glance issue"}
+          ],
+          "correctAnswer": ["B"],
+          "explanation": "DHCP agent assigns IP addresses."
+        }
+      ]
+    },
+    {
+      "week": 5,
+      "questions": [
+        {
+          "id": 41,
+          "type": "MCQ",
+          "question": "A cloud provider guarantees 99% availability. An application is scheduled to run Y hours per day for 20 days. The observed downtime is 4 hours, and the SLA is violated. What is the maximum possible value of Y?",
+          "options": [
+            {"key": "A", "text": "Y < 20"},
+            {"key": "B", "text": "Y ≥ 20.2"},
+            {"key": "C", "text": "Y = 24"},
+            {"key": "D", "text": "Insufficient data"}
+          ],
+          "correctAnswer": ["A"],
+          "explanation": "(1 − 4/(20Y)) < 0.99 ⇒ 4/(20Y) > 0.01 ⇒ 20Y < 400 ⇒ Y < 20."
+        },
+        {
+          "id": 42,
+          "type": "MCQ",
+          "question": "Which statement is always true in a multi-core cloud server?",
+          "options": [
+            {"key": "A", "text": "Power consumption decreases as cores increase"},
+            {"key": "B", "text": "Power consumption increases strictly linearly with cores"},
+            {"key": "C", "text": "Activating more cores increases instantaneous power draw"},
+            {"key": "D", "text": "Energy per task always increases with more cores"}
+          ],
+          "correctAnswer": ["C"],
+          "explanation": "More active cores raise instantaneous power draw; linearity and energy/task vary by workload."
+        },
+        {
+          "id": 43,
+          "type": "MCQ",
+          "question": "An enterprise transitioning from pure on-premise infrastructure to a hybrid cloud model will experience the most significant change in which economic aspect?",
+          "options": [
+            {"key": "A", "text": "Operating expenditure increases relative to capital expenditure"},
+            {"key": "B", "text": "Total cost of ownership (TCO) always decreases"},
+            {"key": "C", "text": "Fixed costs does not decrease while variable costs increase"},
+            {"key": "D", "text": "Annual revenue decreases due to infrastructure overhead"}
+          ],
+          "correctAnswer": ["A"],
+          "explanation": "Hybrid shifts spend from CapEx to OpEx via cloud subscriptions."
+        },
+        {
+          "id": 44,
+          "type": "MCQ",
+          "question": "Which cloud characteristic most directly improves cost efficiency for unpredictable workloads?",
+          "options": [
+            {"key": "A", "text": "High availability"},
+            {"key": "B", "text": "Elastic scalability"},
+            {"key": "C", "text": "Geographic redundancy"},
+            {"key": "D", "text": "Dedicated hardware"}
+          ],
+          "correctAnswer": ["B"],
+          "explanation": "Elasticity scales resources with demand, avoiding overprovisioning costs."
+        },
+        {
+          "id": 45,
+          "type": "MCQ",
+          "question": "Which technology allows multiple operating systems to run on the same physical server?",
+          "options": [
+            {"key": "A", "text": "Containerization"},
+            {"key": "B", "text": "Virtualization"},
+            {"key": "C", "text": "Load balancing"},
+            {"key": "D", "text": "RAID"}
+          ],
+          "correctAnswer": ["B"],
+          "explanation": "Hypervisor-based virtualization runs multiple OS instances on shared hardware."
+        },
+        {
+          "id": 46,
+          "type": "MCQ",
+          "question": "Which factor MOST improves MapReduce performance in the cloud?",
+          "options": [
+            {"key": "A", "text": "Increasing reducer count"},
+            {"key": "B", "text": "Increasing replication factor"},
+            {"key": "C", "text": "Scheduling mappers on nodes storing the data"},
+            {"key": "D", "text": "Using larger block size only"}
+          ],
+          "correctAnswer": ["C"],
+          "explanation": "Data locality minimizes network transfer during the map phase."
+        },
+        {
+          "id": 47,
+          "type": "MCQ",
+          "question": "Increasing HDFS block size generally results in:",
+          "options": [
+            {"key": "A", "text": "More parallelism"},
+            {"key": "B", "text": "Fewer mappers & reduced scheduling overhead"},
+            {"key": "C", "text": "More shuffle traffic"},
+            {"key": "D", "text": "Reduced fault tolerance"}
+          ],
+          "correctAnswer": ["B"],
+          "explanation": "Larger blocks create fewer splits → fewer map tasks and lower scheduling overhead."
+        },
+        {
+          "id": 48,
+          "type": "MCQ",
+          "question": "In a cloud data center, an organization must choose between containerization and full virtualization for a high-density workload. Which statement best reflects the trade-off?",
+          "options": [
+            {"key": "A", "text": "Containers provide stronger isolation than VMs because they use separate kernels"},
+            {"key": "B", "text": "VMs have lower overhead because they share the host OS kernel"},
+            {"key": "C", "text": "Containers achieve higher density but weaker isolation compared to VMs"},
+            {"key": "D", "text": "Both have identical resource overhead"}
+          ],
+          "correctAnswer": ["C"],
+          "explanation": "Containers share the host kernel (higher density) but offer weaker isolation than VMs."
+        },
+        {
+          "id": 49,
+          "type": "MCQ",
+          "question": "A cloud provider runs 8 physical servers hosting 32 VMs with an average CPU utilization of 50%. After consolidation to 5 servers with 75% utilization, which consequence is most likely?",
+          "options": [
+            {"key": "A", "text": "Total power consumption decreased; SLA violation risk increased"},
+            {"key": "B", "text": "Total power consumption increased; SLA improved"},
+            {"key": "C", "text": "Total power consumption decreased; SLA unaffected"},
+            {"key": "D", "text": "Insufficient data"}
+          ],
+          "correctAnswer": ["A"],
+          "explanation": "Fewer active servers reduce power, but higher utilization reduces headroom, increasing SLA risk."
+        },
+        {
+          "id": 50,
+          "type": "MCQ",
+          "question": "Which resource management technique helps avoid hotspots in a cloud cluster?",
+          "options": [
+            {"key": "A", "text": "Energy-aware scheduling"},
+            {"key": "B", "text": "VM migration / load balancing"},
+            {"key": "C", "text": "Increasing replication factor"},
+            {"key": "D", "text": "Using larger HDFS blocks"}
+          ],
+          "correctAnswer": ["B"],
+          "explanation": "Live migration and load balancing distribute workloads to prevent bottlenecks."
+        }
+      ]
+    },
+    {
+      "week": 6,
+      "questions": [
+        {
+          "id": 51,
+          "type": "MCQ",
+          "question": "An attacker captures a legitimate authentication token from a user session and replays that token later to perform actions as the user. This kind of attack primarily compromises which security property?",
+          "options": [
+            {"key": "A", "text": "Confidentiality"},
+            {"key": "B", "text": "Integrity"},
+            {"key": "C", "text": "Availability"},
+            {"key": "D", "text": "Authenticity"}
+          ],
+          "correctAnswer": ["D"],
+          "explanation": "Replay attacks enable impersonation, violating authenticity."
+        },
+        {
+          "id": 52,
+          "type": "MCQ",
+          "question": "A well-crafted phishing email (that impersonates a bank and convinces a user to provide credentials) can affect which of the following?",
+          "options": [
+            {"key": "A", "text": "Confidentiality"},
+            {"key": "B", "text": "Availability"},
+            {"key": "C", "text": "Integrity"},
+            {"key": "D", "text": "Authenticity"}
+          ],
+          "correctAnswer": ["A"],
+          "explanation": "Phishing leads to exposure of sensitive data, breaking confidentiality."
+        },
+        {
+          "id": 53,
+          "type": "MCQ",
+          "question": "Which of the following is a passive attack?",
+          "options": [
+            {"key": "A", "text": "Modifying packets in transit"},
+            {"key": "B", "text": "Injecting forged packets"},
+            {"key": "C", "text": "Traffic analysis"},
+            {"key": "D", "text": "Denial-of-Service attack"}
+          ],
+          "correctAnswer": ["C"],
+          "explanation": "Passive attacks observe without altering data."
+        },
+        {
+          "id": 54,
+          "type": "MCQ",
+          "question": "An attacker floods a web application with slow HTTP POSTs exhausting connections. This attack is classified as:",
+          "options": [
+            {"key": "A", "text": "Disruption"},
+            {"key": "B", "text": "Disclosure"},
+            {"key": "C", "text": "Usurpation"},
+            {"key": "D", "text": "Deception"}
+          ],
+          "correctAnswer": ["A"],
+          "explanation": "It degrades service → disruption (DoS type)."
+        },
+        {
+          "id": 55,
+          "type": "MCQ",
+          "question": "Which activity attempts to exploit vulnerabilities and demonstrates real-world impact requiring authorization?",
+          "options": [
+            {"key": "A", "text": "Reconnaissance"},
+            {"key": "B", "text": "Vulnerability scanning"},
+            {"key": "C", "text": "Penetration testing"},
+            {"key": "D", "text": "Post-attack investigation"}
+          ],
+          "correctAnswer": ["C"],
+          "explanation": "Pen testing actively exploits vulnerabilities."
+        },
+        {
+          "id": 56,
+          "type": "MCQ",
+          "question": "Which mechanism most directly provides non-repudiation for an online transaction?",
+          "options": [
+            {"key": "A", "text": "Strong password"},
+            {"key": "B", "text": "Symmetric encryption"},
+            {"key": "C", "text": "Logging"},
+            {"key": "D", "text": "Digital signature"}
+          ],
+          "correctAnswer": ["D"],
+          "explanation": "Digital signatures ensure sender cannot deny actions."
+        },
+        {
+          "id": 57,
+          "type": "MCQ",
+          "question": "Statement I: Authorization verifies identity. Statement II: Non-repudiation ensures sender cannot deny sending message.",
+          "options": [
+            {"key": "A", "text": "I TRUE, II FALSE"},
+            {"key": "B", "text": "I FALSE, II TRUE"},
+            {"key": "C", "text": "Both TRUE"},
+            {"key": "D", "text": "Both FALSE"}
+          ],
+          "correctAnswer": ["B"],
+          "explanation": "Authentication verifies identity, not authorization; non-repudiation is correct."
+        },
+        {
+          "id": 58,
+          "type": "MCQ",
+          "question": "A startup wants to deploy code while provider manages OS, middleware, runtime. Which model fits?",
+          "options": [
+            {"key": "A", "text": "SaaS"},
+            {"key": "B", "text": "IaaS"},
+            {"key": "C", "text": "PaaS"},
+            {"key": "D", "text": "DaaS"}
+          ],
+          "correctAnswer": ["C"],
+          "explanation": "PaaS abstracts infrastructure and runtime."
+        },
+        {
+          "id": 59,
+          "type": "MCQ",
+          "question": "Data must be stored within country boundaries. Which risk category?",
+          "options": [
+            {"key": "A", "text": "Compliance"},
+            {"key": "B", "text": "Data Location"},
+            {"key": "C", "text": "Disaster Recovery"},
+            {"key": "D", "text": "Investigative"}
+          ],
+          "correctAnswer": ["B"],
+          "explanation": "Concern is about geographic data storage location."
+        },
+        {
+          "id": 60,
+          "type": "MCQ",
+          "question": "Vendor lock-in is associated with which challenge?",
+          "options": [
+            {"key": "A", "text": "Difficulty migrating data"},
+            {"key": "B", "text": "Data breach"},
+            {"key": "C", "text": "Regulatory audit"},
+            {"key": "D", "text": "Privileged misuse"}
+          ],
+          "correctAnswer": ["A"],
+          "explanation": "Vendor lock-in makes migration difficult due to dependencies."
+        }
+      ]
+    },
+    {
+      "week": 7,
+      "questions": [
+        {"id":61,"type":"MCQ","question":"In a mobile cloud gaming application, users frequently experience frame drops and lag when moving between different Wi‑Fi and cellular networks. The primary underlying challenge specific to Mobile Cloud Computing (MCC) in this scenario is:","options":[{"key":"A","text":"Insufficient number of installed games on the mobile device"},{"key":"B","text":"High dependency on wide‑area network conditions for remote execution"},{"key":"C","text":"Overprovisioned CPU and memory on the mobile device"},{"key":"D","text":"Removal of mobile device caches during gameplay"}],"correctAnswer":["B"],"explanation":"Network variability affects MCC performance."},
+        {"id":62,"type":"MCQ","question":"Which of the following is the primary reason for deploying a cloudlet (micro data center) in a campus or stadium?","options":[{"key":"A","text":"Eliminate encryption"},{"key":"B","text":"Provide low-latency compute"},{"key":"C","text":"Guarantee compliance"},{"key":"D","text":"Replace cloud"}],"correctAnswer":["B"],"explanation":"Cloudlets reduce latency."},
+        {"id":63,"type":"MCQ","question":"Dynamic offloading decision engines often consider an energy-delay trade-off. Which measured parameter below is least useful for that decision at runtime?","options":[{"key":"A","text":"Bandwidth"},{"key":"B","text":"Battery"},{"key":"C","text":"Number of apps"},{"key":"D","text":"CPU time"}],"correctAnswer":["C"],"explanation":"App count irrelevant."},
+        {"id":64,"type":"MCQ","question":"A university deploys a small server cluster inside its campus cafeteria... This resource is best described as:","options":[{"key":"A","text":"Cloud DC"},{"key":"B","text":"Cloudlet"},{"key":"C","text":"Hotspot"},{"key":"D","text":"Satellite"}],"correctAnswer":["B"],"explanation":"Local compute = cloudlet."},
+        {"id":65,"type":"MCQ","question":"A mobile banking app uses MCC... most critical security concern?","options":[{"key":"A","text":"Screen size"},{"key":"B","text":"Icon"},{"key":"C","text":"Color"},{"key":"D","text":"Confidentiality"}],"correctAnswer":["D"],"explanation":"Sensitive data must be protected."},
+        {"id":66,"type":"MCQ","question":"Which of the following is a key advantage of Fog Computing over Cloud Computing?","options":[{"key":"A","text":"Real-time support"},{"key":"B","text":"Centralization"},{"key":"C","text":"Infinite storage"},{"key":"D","text":"No network"}],"correctAnswer":["A"],"explanation":"Fog reduces latency."},
+        {"id":67,"type":"MCQ","question":"Why is 5G + Edge/Fog recommended?","options":[{"key":"A","text":"Zero loss"},{"key":"B","text":"No hardware"},{"key":"C","text":"Low latency + edge processing"},{"key":"D","text":"Public data"}],"correctAnswer":["C"],"explanation":"Combines low latency and local compute."},
+        {"id":68,"type":"MCQ","question":"Geospatial processing optimization?","options":[{"key":"A","text":"Resolution"},{"key":"B","text":"Single thread"},{"key":"C","text":"Short names"},{"key":"D","text":"Partitioning"}],"correctAnswer":["D"],"explanation":"Parallelism improves throughput."},
+        {"id":69,"type":"MCQ","question":"Geospatial cloud challenge?","options":[{"key":"A","text":"High compute/storage"},{"key":"B","text":"Interest"},{"key":"C","text":"No GIS"},{"key":"D","text":"No standards"}],"correctAnswer":["A"],"explanation":"Huge datasets."},
+        {"id":70,"type":"MCQ","question":"Real-time healthcare latency solution?","options":[{"key":"A","text":"Batch"},{"key":"B","text":"Satellite"},{"key":"C","text":"Edge + 5G"},{"key":"D","text":"Offline"}],"correctAnswer":["C"],"explanation":"Edge ensures fast response."}
+      ]
+    },
+    {
+      "week": 8,
+      "questions": [
+        {
+          "id": 71,
+          "type": "MCQ",
+          "question": "In Docker, which command will show all containers (both running and stopped) on the host?",
+          "options": [
+            { "key": "A", "text": "docker ps" },
+            { "key": "B", "text": "docker ps -a" },
+            { "key": "C", "text": "docker container run" },
+            { "key": "D", "text": "docker images" }
+          ],
+          "correctAnswer": ["B"],
+          "explanation": "docker ps -a lists all containers, including stopped ones."
+        },
+        {
+          "id": 72,
+          "type": "MCQ",
+          "question": "Which statement about Docker volumes is TRUE?",
+          "options": [
+            { "key": "A", "text": "Docker volumes are stored inside a container’s writable layer." },
+            { "key": "B", "text": "Docker volumes are automatically deleted when a container stops." },
+            { "key": "C", "text": "Docker volumes persist independently of the container lifecycle." },
+            { "key": "D", "text": "Docker volumes can only be attached to one container at a time." }
+          ],
+          "correctAnswer": ["C"],
+          "explanation": "Volumes persist outside the container lifecycle and can be reused."
+        },
+        {
+          "id": 73,
+          "type": "MCQ",
+          "question": "Which statement best describes the relationship between containers and virtual machines?",
+          "options": [
+            { "key": "A", "text": "A single container usually includes its own kernel, separate from the host." },
+            { "key": "B", "text": "Multiple containers can share the same OS kernel while running on a VM." },
+            { "key": "C", "text": "Containers must run directly on bare-metal hardware." },
+            { "key": "D", "text": "VMs must always run inside containers." }
+          ],
+          "correctAnswer": ["B"],
+          "explanation": "Containers share the host kernel (even if that host is a VM)."
+        },
+        {
+          "id": 74,
+          "type": "MCQ",
+          "question": "Which of the following is NOT a primary responsibility of Kubernetes?",
+          "options": [
+            { "key": "A", "text": "Automatic restart of failed containers." },
+            { "key": "B", "text": "Scheduling containers across a cluster of nodes." },
+            { "key": "C", "text": "Providing low-level hardware virtualization via hypervisor extensions." },
+            { "key": "D", "text": "Load balancing traffic across multiple replicas of a service." }
+          ],
+          "correctAnswer": ["C"],
+          "explanation": "Kubernetes orchestrates containers; hypervisors handle hardware virtualization."
+        },
+        {
+          "id": 75,
+          "type": "MCQ",
+          "question": "In a Green Cloud data center, which strategy most directly reduces energy consumption while maintaining SLA as much as possible?",
+          "options": [
+            { "key": "A", "text": "Keeping all servers powered on but underutilized to handle sudden spikes." },
+            { "key": "B", "text": "Randomly assigning VMs to physical hosts to spread heat evenly." },
+            { "key": "C", "text": "Consolidating VMs onto fewer physical servers and powering down idle machines." },
+            { "key": "D", "text": "Running all workloads on the oldest hardware first to extend newer hardware lifetime." }
+          ],
+          "correctAnswer": ["C"],
+          "explanation": "VM consolidation reduces active machines and energy use."
+        },
+        {
+          "id": 76,
+          "type": "MCQ",
+          "question": "Which is the biggest practical challenge when integrating wireless sensor networks (WSNs) directly into a Sensor-Cloud?",
+          "options": [
+            { "key": "A", "text": "Sensors typically cannot support full virtualization due to limited compute/memory." },
+            { "key": "B", "text": "Sensor nodes always have plentiful power and do not need energy-aware designs." },
+            { "key": "C", "text": "Sensors typically produce low-volume data." },
+            { "key": "D", "text": "Sensors natively run Kubernetes." }
+          ],
+          "correctAnswer": ["A"],
+          "explanation": "Sensor nodes are resource-constrained and need gateways/middleware."
+        },
+        {
+          "id": 77,
+          "type": "MCQ",
+          "question": "Which is the biggest practical challenge when integrating wireless sensor networks (WSNs) directly into a Sensor-Cloud?",
+          "options": [
+            { "key": "A", "text": "Sensors typically cannot support full virtualization due to limited compute/memory." },
+            { "key": "B", "text": "Sensor nodes always have plentiful power and do not need energy-aware designs." },
+            { "key": "C", "text": "Sensors typically produce low-volume data." },
+            { "key": "D", "text": "Sensors natively run Kubernetes." }
+          ],
+          "correctAnswer": ["A"],
+          "explanation": "Sensor nodes are resource-constrained and need gateways/middleware."
+        },
+        {
+          "id": 78,
+          "type": "MCQ",
+          "question": "Why is it often necessary to preprocess or aggregate sensor data before long-term storage in large-scale IoT systems?",
+          "options": [
+            { "key": "A", "text": "To reduce rapidly growing storage and processing costs from raw high-volume data" },
+            { "key": "B", "text": "Because all sensor data is already compressed" },
+            { "key": "C", "text": "To eliminate the need for cloud infrastructure" },
+            { "key": "D", "text": "To make sensors consume more battery power" }
+          ],
+          "correctAnswer": ["A"],
+          "explanation": "Aggregation reduces data volume, lowering storage and compute costs."
+        },
+        {
+          "id": 79,
+          "type": "MCQ",
+          "question": "Consider statements about virtualization in a Sensor Cloud: S1: Virtual sensors can be created by aggregating/filtering data. S2: Virtualization allows multiple applications to share the same physical sensors. Which is correct?",
+          "options": [
+            { "key": "A", "text": "S1 True, S2 False" },
+            { "key": "B", "text": "S1 False, S2 True" },
+            { "key": "C", "text": "Both True" },
+            { "key": "D", "text": "Both False" }
+          ],
+          "correctAnswer": ["C"],
+          "explanation": "Virtual sensors and sharing are core benefits of sensor-cloud virtualization."
+        },
+        {
+          "id": 80,
+          "type": "MCQ",
+          "question": "What is the primary reason latency-critical IoT applications cannot rely solely on a centralized cloud?",
+          "options": [
+            { "key": "A", "text": "Cloud data centers are too expensive" },
+            { "key": "B", "text": "Network distance introduces unacceptable round-trip latency" },
+            { "key": "C", "text": "Cloud platforms do not support real-time analytics" },
+            { "key": "D", "text": "IoT devices cannot connect continuously" }
+          ],
+          "correctAnswer": ["B"],
+          "explanation": "Propagation and network delays to distant clouds violate strict latency requirements."
+        }
+      ]
+    },
+    {
+      "week": 9,
+      "questions": [
+        {
+          "id": 81,
+          "type": "MCQ",
+          "question": "Which of the following best describes the difference between cloud computing and fog computing?",
+          "options": [
+            {"key":"A","text":"Cloud processes data near IoT devices"},
+            {"key":"B","text":"Cloud distributes processing across gateways"},
+            {"key":"C","text":"Cloud is centralized, fog is closer to devices"},
+            {"key":"D","text":"Cloud only provides storage"}
+          ],
+          "correctAnswer": ["C"],
+          "explanation": "Cloud is centralized while fog brings computation closer to edge devices."
+        },
+        {
+          "id": 82,
+          "type": "MCQ",
+          "question": "Which layer processes data closest to IoT sensors?",
+          "options": [
+            {"key":"A","text":"Cloud"},
+            {"key":"B","text":"Fog"},
+            {"key":"C","text":"Edge"},
+            {"key":"D","text":"Application"}
+          ],
+          "correctAnswer": ["C"],
+          "explanation": "Edge layer operates nearest to sensors."
+        },
+        {
+          "id": 83,
+          "type": "MCQ",
+          "question": "What is the primary benefit of fog computing?",
+          "options": [
+            {"key":"A","text":"High storage"},
+            {"key":"B","text":"Low latency"},
+            {"key":"C","text":"Unlimited compute"},
+            {"key":"D","text":"Centralization"}
+          ],
+          "correctAnswer": ["B"],
+          "explanation": "Fog reduces latency by processing closer to source."
+        },
+        {
+          "id": 84,
+          "type": "MCQ",
+          "question": "Which component manages IoT device communication?",
+          "options": [
+            {"key":"A","text":"Gateway"},
+            {"key":"B","text":"Database"},
+            {"key":"C","text":"Hypervisor"},
+            {"key":"D","text":"Compiler"}
+          ],
+          "correctAnswer": ["A"],
+          "explanation": "Gateways connect sensors to networks/cloud."
+        },
+        {
+          "id": 85,
+          "type": "MCQ",
+          "question": "Which protocol is commonly used in IoT?",
+          "options": [
+            {"key":"A","text":"HTTP"},
+            {"key":"B","text":"MQTT"},
+            {"key":"C","text":"FTP"},
+            {"key":"D","text":"SMTP"}
+          ],
+          "correctAnswer": ["B"],
+          "explanation": "MQTT is lightweight and widely used in IoT."
+        },
+        {
+          "id": 86,
+          "type": "MCQ",
+          "question": "Which system uses distributed sensors and actuators?",
+          "options": [
+            {"key":"A","text":"CPS"},
+            {"key":"B","text":"DBMS"},
+            {"key":"C","text":"Compiler"},
+            {"key":"D","text":"OS"}
+          ],
+          "correctAnswer": ["A"],
+          "explanation": "Cyber-Physical Systems integrate sensors and actuators."
+        },
+        {
+          "id": 87,
+          "type": "MCQ",
+          "question": "Which is a key IoT challenge?",
+          "options": [
+            {"key":"A","text":"Low scalability"},
+            {"key":"B","text":"Security"},
+            {"key":"C","text":"No devices"},
+            {"key":"D","text":"No data"}
+          ],
+          "correctAnswer": ["B"],
+          "explanation": "Security is a major concern in IoT systems."
+        },
+        {
+          "id": 88,
+          "type": "MCQ",
+          "question": "Which enables device-to-device communication?",
+          "options": [
+            {"key":"A","text":"V2V"},
+            {"key":"B","text":"HTTP"},
+            {"key":"C","text":"DNS"},
+            {"key":"D","text":"SMTP"}
+          ],
+          "correctAnswer": ["A"],
+          "explanation": "V2V allows direct communication between vehicles/devices."
+        },
+        {
+          "id": 89,
+          "type": "MCQ",
+          "question": "Which IoT layer handles data analytics?",
+          "options": [
+            {"key":"A","text":"Perception"},
+            {"key":"B","text":"Network"},
+            {"key":"C","text":"Application"},
+            {"key":"D","text":"Transport"}
+          ],
+          "correctAnswer": ["C"],
+          "explanation": "Application layer performs analytics and services."
+        },
+        {
+          "id": 90,
+          "type": "MCQ",
+          "question": "Which technology supports smart cities?",
+          "options": [
+            {"key":"A","text":"IoT"},
+            {"key":"B","text":"FTP"},
+            {"key":"C","text":"Compiler"},
+            {"key":"D","text":"Assembler"}
+          ],
+          "correctAnswer": ["A"],
+          "explanation": "IoT enables smart city infrastructure and services."
+        }
+      ]
+    },
+    {
+      "week": 10,
+      "questions": [
+        {
+          "id": 91,
+          "type": "MCQ",
+          "question": "Which issue is most critical when performing live VM migration across geographically distributed data centers?",
+          "options": [
+            { "key": "A", "text": "Uniform CPU clock speed across hosts" },
+            { "key": "B", "text": "High network latency and bandwidth variability between sites" },
+            { "key": "C", "text": "Availability of local storage at the source host" },
+            { "key": "D", "text": "Increasing the number of VM snapshots" }
+          ],
+          "correctAnswer": ["B"],
+          "explanation": "Wide-area live migration is dominated by network latency and bandwidth variability."
+        },
+        {
+          "id": 92,
+          "type": "MCQ",
+          "question": "Which migration technique generally consumes the highest network bandwidth?",
+          "options": [
+            { "key": "A", "text": "Cold migration" },
+            { "key": "B", "text": "Pre-copy migration" },
+            { "key": "C", "text": "Post-copy migration" },
+            { "key": "D", "text": "Offline image transfer" }
+          ],
+          "correctAnswer": ["B"],
+          "explanation": "Pre-copy retransmits dirty pages multiple times, increasing total network traffic."
+        },
+        {
+          "id": 93,
+          "type": "MCQ",
+          "question": "Which factor most increases energy consumption during live migration in fog environments?",
+          "options": [
+            { "key": "A", "text": "Small VM memory footprint" },
+            { "key": "B", "text": "Short network distance between nodes" },
+            { "key": "C", "text": "Frequent retransmission of dirty memory pages" },
+            { "key": "D", "text": "Low CPU utilization on source host" }
+          ],
+          "correctAnswer": ["C"],
+          "explanation": "Repeated transmission of dirty pages increases CPU, network use, and duration."
+        },
+        {
+          "id": 94,
+          "type": "MCQ",
+          "question": "In container-based cloud environments, what is the primary role of Kubernetes?",
+          "options": [
+            { "key": "A", "text": "To build container images from application source code" },
+            { "key": "B", "text": "To provide low-level container runtime like Docker Engine" },
+            { "key": "C", "text": "To orchestrate, schedule, scale, and manage containers across clusters" },
+            { "key": "D", "text": "To replace virtual machines entirely" }
+          ],
+          "correctAnswer": ["C"],
+          "explanation": "Kubernetes orchestrates deployment, scaling, scheduling, and management of containers."
+        },
+        {
+          "id": 95,
+          "type": "MCQ",
+          "question": "Which Docker component is responsible for handling build instructions defined in a Dockerfile?",
+          "options": [
+            { "key": "A", "text": "Docker Hub" },
+            { "key": "B", "text": "Docker CLI" },
+            { "key": "C", "text": "Docker Daemon" },
+            { "key": "D", "text": "Docker Registry" }
+          ],
+          "correctAnswer": ["C"],
+          "explanation": "The Docker Daemon processes Dockerfile instructions and builds images."
+        },
+        {
+          "id": 96,
+          "type": "MCQ",
+          "question": "Which Docker feature ensures that a container runs in isolation from the host system?",
+          "options": [
+            { "key": "A", "text": "Hypervisor" },
+            { "key": "B", "text": "Linux namespaces and cgroups" },
+            { "key": "C", "text": "Virtual machine snapshots" },
+            { "key": "D", "text": "Docker Swarm" }
+          ],
+          "correctAnswer": ["B"],
+          "explanation": "Namespaces isolate processes; cgroups enforce resource limits."
+        },
+        {
+          "id": 97,
+          "type": "MCQ",
+          "question": "Statement 1: Docker volumes persist data even if a container is deleted. Statement 2: Data stored inside a container’s writable layer remains safe after the container is removed.",
+          "options": [
+            { "key": "A", "text": "Only statement 1 is true" },
+            { "key": "B", "text": "Only statement 2 is true" },
+            { "key": "C", "text": "Both statements are true" },
+            { "key": "D", "text": "Both statements are false" }
+          ],
+          "correctAnswer": ["A"],
+          "explanation": "Volumes persist beyond container lifecycle; writable layer data is removed with the container."
+        },
+        {
+          "id": 98,
+          "type": "MCQ",
+          "question": "In Docker, __________ is responsible for creating and managing containers on the host system.",
+          "options": [
+            { "key": "A", "text": "Docker Hub" },
+            { "key": "B", "text": "Docker Engine" },
+            { "key": "C", "text": "Kubernetes" },
+            { "key": "D", "text": "Dockerfile" }
+          ],
+          "correctAnswer": ["B"],
+          "explanation": "Docker Engine is the core runtime that builds and runs containers."
+        },
+        {
+          "id": 99,
+          "type": "MCQ",
+          "question": "If a VM has 64 GB memory and the migration channel supports 8 MB/sec, what is the total migration time and downtime for non-live VM migration?",
+          "options": [
+            { "key": "A", "text": "1 hour, 1 hour" },
+            { "key": "B", "text": "2 hours, 2 hours" },
+            { "key": "C", "text": "2.5 hours, 2.5 hours" },
+            { "key": "D", "text": "3 hours, 3 hours" }
+          ],
+          "correctAnswer": ["B"],
+          "explanation": "(64×2^30)/(8×2^20)=8192s≈2.27h≈2h for non-live migration (full downtime)."
+        },
+        {
+          "id": 100,
+          "type": "MCQ",
+          "question": "Containers require a full guest operating system to run.",
+          "options": [
+            { "key": "A", "text": "True" },
+            { "key": "B", "text": "False" }
+          ],
+          "correctAnswer": ["B"],
+          "explanation": "Containers share the host OS kernel and do not require a full guest OS."
+        }
+      ]
+    },
+    {
+      "week": 11,
+      "questions": [
+        {
+          "id": 101,
+          "type": "MCQ",
+          "question": "Which characteristic most distinguishes Dew computing from Edge computing?",
+          "options": [
+            { "key": "A", "text": "Both rely completely on continuous internet connectivity" },
+            { "key": "B", "text": "Dew computing nodes can operate fully offline and later synchronize with the cloud" },
+            { "key": "C", "text": "Edge computing provides only storage, while dew provides computation" },
+            { "key": "D", "text": "Dew computing replaces cloud infrastructure entirely" }
+          ],
+          "correctAnswer": ["B"],
+          "explanation": "Dew computing emphasizes offline operation with later synchronization."
+        },
+        {
+          "id": 102,
+          "type": "MCQ",
+          "question": "Which application scenario best fits Dew computing?",
+          "options": [
+            { "key": "A", "text": "Real-time stock trading requiring constant global updates" },
+            { "key": "B", "text": "Remote rural education systems with unstable internet connectivity" },
+            { "key": "C", "text": "High-performance weather modeling in supercomputers" },
+            { "key": "D", "text": "Centralized banking transaction processing" }
+          ],
+          "correctAnswer": ["B"],
+          "explanation": "Dew computing suits intermittent connectivity environments."
+        },
+        {
+          "id": 103,
+          "type": "MCQ",
+          "question": "Which layer in Dew computing is primarily responsible for conflict resolution after offline operation?",
+          "options": [
+            { "key": "A", "text": "Physical sensor layer" },
+            { "key": "B", "text": "Dew layer device" },
+            { "key": "C", "text": "Cloud layer synchronization service" },
+            { "key": "D", "text": "Network routing layer" }
+          ],
+          "correctAnswer": ["C"],
+          "explanation": "Cloud layer handles synchronization and conflict resolution."
+        },
+        {
+          "id": 104,
+          "type": "MCQ",
+          "question": "What is the main trade-off introduced by Dew computing?",
+          "options": [
+            { "key": "A", "text": "Reduced latency vs increased hardware virtualization" },
+            { "key": "B", "text": "Local autonomy vs data consistency complexity" },
+            { "key": "C", "text": "High scalability vs low storage" },
+            { "key": "D", "text": "Better security vs no offline capability" }
+          ],
+          "correctAnswer": ["B"],
+          "explanation": "Offline autonomy increases complexity of data consistency."
+        },
+        {
+          "id": 105,
+          "type": "MCQ",
+          "question": "Which issue commonly affects performance in serverless applications?",
+          "options": [
+            { "key": "A", "text": "VM hypervisor overhead" },
+            { "key": "B", "text": "Cold start latency" },
+            { "key": "C", "text": "Disk fragmentation" },
+            { "key": "D", "text": "Hardware driver conflicts" }
+          ],
+          "correctAnswer": ["B"],
+          "explanation": "Cold starts delay function execution when initializing runtime."
+        },
+        {
+          "id": 106,
+          "type": "MCQ",
+          "question": "Why are serverless functions typically designed to be stateless?",
+          "options": [
+            { "key": "A", "text": "To reduce electricity consumption" },
+            { "key": "B", "text": "Because local storage is unlimited" },
+            { "key": "C", "text": "To allow automatic scaling and parallel execution without dependency conflicts" },
+            { "key": "D", "text": "To avoid using APIs" }
+          ],
+          "correctAnswer": ["C"],
+          "explanation": "Statelessness enables scalable parallel execution."
+        },
+        {
+          "id": 107,
+          "type": "MCQ",
+          "question": "Which factor most limits the suitability of FaaS for long-running scientific simulations?",
+          "options": [
+            { "key": "A", "text": "Lack of GPU support" },
+            { "key": "B", "text": "Function execution time limits enforced by providers" },
+            { "key": "C", "text": "No internet access" },
+            { "key": "D", "text": "Inability to process data streams" }
+          ],
+          "correctAnswer": ["B"],
+          "explanation": "Execution time limits make FaaS unsuitable for long jobs."
+        },
+        {
+          "id": 108,
+          "type": "MCQ",
+          "question": "Why is direct file system storage unreliable for persistent data in FaaS?",
+          "options": [
+            { "key": "A", "text": "File systems are encrypted" },
+            { "key": "B", "text": "Functions run on different hosts and local storage is ephemeral" },
+            { "key": "C", "text": "Storage speed is too slow" },
+            { "key": "D", "text": "Providers disable disk access" }
+          ],
+          "correctAnswer": ["B"],
+          "explanation": "FaaS instances are ephemeral; local storage is not persistent."
+        },
+        {
+          "id": 109,
+          "type": "MCQ",
+          "question": "Which of the following describes a hard limit for AWS Lambda function execution?",
+          "options": [
+            { "key": "A", "text": "Functions can run indefinitely" },
+            { "key": "B", "text": "Maximum timeout of 15 minutes per invocation" },
+            { "key": "C", "text": "Up to 1 hour execution" },
+            { "key": "D", "text": "No upper bound" }
+          ],
+          "correctAnswer": ["B"],
+          "explanation": "AWS Lambda limits execution to 15 minutes."
+        },
+        {
+          "id": 110,
+          "type": "MCQ",
+          "question": "Amazon Redshift is a fully managed cloud data warehouse service provided by:",
+          "options": [
+            { "key": "A", "text": "Google" },
+            { "key": "B", "text": "Microsoft" },
+            { "key": "C", "text": "Amazon Web Services" },
+            { "key": "D", "text": "Oracle" }
+          ],
+          "correctAnswer": ["C"],
+          "explanation": "Redshift is AWS's data warehousing service."
+        }
+      ]
+    },
+    {
+      "week": 12,
+      "questions": [
+        {
+          "id": 111,
+          "type": "MSQ",
+          "question": "MCC helps mobile devices by: 1. Extending storage capacity 2. Supporting heavy data analytics 3. Removing wireless communication delays completely 4. Enabling scalable resource usage",
+          "options": [
+            { "key": "A", "text": "1, 2, and 4 only" },
+            { "key": "B", "text": "1 and 3 only" },
+            { "key": "C", "text": "2 and 3 only" },
+            { "key": "D", "text": "All of the above" }
+          ],
+          "correctAnswer": ["A"],
+          "explanation": "MCC extends storage, supports analytics, and enables scalability; it cannot eliminate communication delays."
+        },
+        {
+          "id": 112,
+          "type": "MCQ",
+          "question": "Which type of data is primarily handled in Spatial Cloud Computing systems?",
+          "options": [
+            { "key": "A", "text": "Text logs" },
+            { "key": "B", "text": "Financial transactions" },
+            { "key": "C", "text": "Geospatial data (coordinates, maps, satellite imagery)" }
+          ],
+          "correctAnswer": ["C"],
+          "explanation": "Spatial cloud computing focuses on geospatial/GIS data."
+        },
+        {
+          "id": 113,
+          "type": "MCQ",
+          "question": "Which application domain most benefits from Spatial Cloud Computing?",
+          "options": [
+            { "key": "A", "text": "Online gaming leaderboards" },
+            { "key": "B", "text": "Weather forecasting and disaster management" },
+            { "key": "C", "text": "Social media messaging" },
+            { "key": "D", "text": "Office document editing" }
+          ],
+          "correctAnswer": ["B"],
+          "explanation": "Large-scale geospatial analytics is crucial for weather and disaster systems."
+        },
+        {
+          "id": 114,
+          "type": "MCQ",
+          "question": "In Cyber-Physical Systems (CPS), real-time feedback between sensors and actuators is essential for:",
+          "options": [
+            { "key": "A", "text": "Data archiving" },
+            { "key": "B", "text": "Closed-loop control" },
+            { "key": "C", "text": "Static data analysis" },
+            { "key": "D", "text": "Batch processing" }
+          ],
+          "correctAnswer": ["B"],
+          "explanation": "CPS relies on feedback loops between sensing, computation, and actuation."
+        },
+        {
+          "id": 115,
+          "type": "MCQ",
+          "question": "A_________ is a trace generated by a moving object in geographical space, usually represented by a series of chronologically ordered points.",
+          "options": [
+            { "key": "A", "text": "Time series" },
+            { "key": "B", "text": "Road map" },
+            { "key": "C", "text": "Spatial trajectory" },
+            { "key": "D", "text": "Spatial crowdsourcing" }
+          ],
+          "correctAnswer": ["C"],
+          "explanation": "A spatial trajectory represents the path of a moving object over time."
+        },
+        {
+          "id": 116,
+          "type": "MCQ",
+          "question": "Smart health monitoring systems where wearable sensors collect data, nearby gateways preprocess it, and cloud servers perform long-term analytics represent which paradigm?",
+          "options": [
+            { "key": "A", "text": "Edge computing only" },
+            { "key": "B", "text": "IoT without cloud support" },
+            { "key": "C", "text": "Cloud–Fog–Edge integrated IoHT architecture" },
+            { "key": "D", "text": "Centralized cloud computing" }
+          ],
+          "correctAnswer": ["C"],
+          "explanation": "This is a multi-layer architecture combining edge, fog, and cloud."
+        },
+        {
+          "id": 117,
+          "type": "MCQ",
+          "question": "In V2V communication, the primary objective is:",
+          "options": [
+            { "key": "A", "text": "Providing internet access to vehicles" },
+            { "key": "B", "text": "Exchanging safety-critical information such as speed, position, and braking" },
+            { "key": "C", "text": "Supporting infotainment systems" },
+            { "key": "D", "text": "Uploading vehicle data to cloud storage" }
+          ],
+          "correctAnswer": ["B"],
+          "explanation": "V2V focuses on safety messaging between vehicles."
+        },
+        {
+          "id": 118,
+          "type": "MCQ",
+          "question": "Which technology is most commonly associated with low-latency V2X safety messaging?",
+          "options": [
+            { "key": "A", "text": "Bluetooth" },
+            { "key": "B", "text": "Wi-Fi (802.11n)" },
+            { "key": "C", "text": "DSRC / IEEE 802.11p" },
+            { "key": "D", "text": "NFC" }
+          ],
+          "correctAnswer": ["C"],
+          "explanation": "DSRC (802.11p) is designed for vehicular low-latency communication."
+        },
+        {
+          "id": 119,
+          "type": "MCQ",
+          "question": "A major benefit of real-time mobility analytics in urban transport systems is:",
+          "options": [
+            { "key": "A", "text": "Eliminating traffic laws" },
+            { "key": "B", "text": "Dynamic traffic signal optimization based on live vehicle density" },
+            { "key": "C", "text": "Reducing vehicle manufacturing costs" },
+            { "key": "D", "text": "Preventing all accidents" }
+          ],
+          "correctAnswer": ["B"],
+          "explanation": "Real-time data enables adaptive traffic control."
+        },
+        {
+          "id": 120,
+          "type": "MCQ",
+          "question": "Which of the following is a key advantage of 5G eMBB over 4G LTE?",
+          "options": [
+            { "key": "A", "text": "Lower latency for critical control" },
+            { "key": "B", "text": "Extremely high data rates and improved bandwidth efficiency" },
+            { "key": "C", "text": "Infinite coverage" },
+            { "key": "D", "text": "Eliminates base stations" }
+          ],
+          "correctAnswer": ["B"],
+          "explanation": "eMBB focuses on high throughput and bandwidth efficiency."
+        }
+      ]
+    }
+  ]
+}
