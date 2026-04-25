@@ -224,7 +224,7 @@
             {"key": "A", "text": "True"},
             {"key": "B", "text": "False"}
           ],
-          "correctAnswer": ["A"],
+          "correctAnswer": ["B"],
           "explanation": "Requires OS modification reducing flexibility."
         },
         {
